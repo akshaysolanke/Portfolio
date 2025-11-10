@@ -1,0 +1,120 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.myform {
+    width: 50%;
+}
+.a-contact{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 100px;
+   
+}
+.a-contact h2{
+    color: #007BFF;
+    animation: headinganimation 1s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 0px 40px 0px;
+
+}
+
+
+@keyframes headinganimation {
+     0%{
+        transform: translateY(-20px);
+    }
+   100%{
+        transform: translateY(0px);
+    }
+}
+
+.a-form {
+    width: 70%;
+    margin: auto;
+    box-shadow: 0 0 40px rgba(14, 14, 14, 0.349);
+    border-radius: 10px;
+    animation: formanimation 1s;
+    
+}
+@keyframes formanimation {
+
+    0%{
+        transform: translateY(60px);
+    }
+   100%{
+        transform: translateY(0px);
+    }
+    
+}
+
+.formbox {
+    padding: 20px;
+    
+}
+.formbox input{
+    width: 100%;
+    border: 0.3px solid rgba(0, 0, 0, 0.285);
+    outline: none;
+    margin: 7px 0px;
+    padding: 10px 0px;
+    border-radius: 8px;
+}
+.formbox textarea{
+    width: 100%;
+    border: 0.3px solid rgba(0, 0, 0, 0.285);
+    outline: none;
+    margin: 7px 0px;
+    border-radius: 8px;
+}
+.formbox input::placeholder{
+    padding: 10px;
+    font-size: 14px;
+}
+.formbox button{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.formbox button:hover{
+    background-color: blue;
+    color: white;
+}
+
+.formbox label {
+    font-weight: 500;
+}
+
+.email {
+    border-top: 1px solid rgba(0, 0, 0, 0.217);
+    margin-top: 20px;
+    padding: 20px ;
+}
+
+.email a {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    text-decoration: none;
+    color: black;
+}
+
+.email a span:hover{
+    text-decoration: underline;
+}
+
+/* responsive  */
+
+@media (max-width:480px){
+    
+    .myform {
+        width: 100%;
+    }
+    .a-form {
+        width: 80%;
+    }
+}
