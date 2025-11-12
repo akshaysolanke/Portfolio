@@ -12,7 +12,7 @@ footer{
 .box {
     width: 25%;
     margin: auto;
-    line-height: 40px;
+    line-height: 40px;                                                                                                                                              
     padding-top: 30px;
     padding-bottom: 10px;
 }
@@ -37,8 +37,10 @@ footer{
 
     .box {
     width: 80%;
-}
-
+    }
+    .bottom span{
+        font-size: 13px;
+    }
 
 
 }

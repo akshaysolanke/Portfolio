@@ -18,7 +18,7 @@ const Contact = () => {
             <div className="email">
               <a href="mailto:akshayashoksolanke@gmail.com">Email id - <span>akshayashoksolanke@gmail.com</span></a>
               <div style={{display:"flex",alignItems:"center",justifyContent:"center"}} className="contact">
-                <a href="tel:+8010248192">Contact No - <span>8010248192</span></a>
+                <a href="tel:+8010248192">Contact No -<span>8010248192</span></a>
                 <a href="tel:+7385048192"><span>,7385048192</span></a>
                 </div>
             </div>

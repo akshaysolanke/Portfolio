@@ -84,8 +84,11 @@ button{
 }
 
     h6{
-        font-size: 13px;
+        font-size: 12px;
         margin-top: 20px;
+        align-items: center;
+        justify-content: center;
+        display: flex;
     }
     .imgBox{
         height: 200px;
